@@ -38,8 +38,14 @@ Los servicios son la base de tu página de reservas: cada cita que agenda un cli
   <Step title="Decide si permite cantidad (opcional)">
     Activa el interruptor **Permite cantidad** si en una misma cita sueles hacer el servicio más de una vez, por ejemplo varias resinas en una visita al dentista. Al agendar desde el panel o la app, tu equipo podrá indicar cuántas unidades se harán y TimeNest multiplica el precio. Viene desactivado. Consulta [Agendar más de una unidad del mismo servicio](/citas/crear-y-cancelar#agendar-más-de-una-unidad-del-mismo-servicio).
   </Step>
+  <Step title="Elige dónde se ofrece">
+    En **Dónde se ofrece** elige **Todas las sucursales** o **Solo algunas** y marca las sucursales que lo ofrecen. Con **Todas las sucursales**, el servicio también se ofrecerá en las sucursales que abras más adelante. Si tienes una sola sucursal, este paso no aparece. Consulta [Precio y duración por sucursal](#precio-y-duración-por-sucursal).
+  </Step>
+  <Step title="Elige quién lo ofrece">
+    En **Quién lo ofrece** marca a los profesionales que dan el servicio. En un servicio nuevo todos salen marcados; desmarca a quien no lo haga. Consulta [Elegir quién ofrece el servicio](#elegir-quién-ofrece-el-servicio).
+  </Step>
   <Step title="Guarda el servicio">
-    Haz clic en **Agregar servicio**. El servicio queda disponible de inmediato en todas tus sucursales.
+    Haz clic en **Agregar servicio**. El servicio queda disponible de inmediato en las sucursales que elegiste, con los profesionales que marcaste.
   </Step>
 </Steps>
 
@@ -57,21 +63,48 @@ Si conectaste tu cuenta de Mercado Pago en **Ajustes → Operación → Integrac
 
 ---
 
-## Asignar el servicio a tus profesionales
+## Elegir quién ofrece el servicio
 
-Para que un profesional aparezca disponible cuando un cliente seleccione un servicio, ese servicio debe estar marcado en su ficha. Ve a **Ajustes → Negocio → Equipo**, haz clic en **Editar** en la tarjeta del profesional y marca el servicio en la lista **Servicios que presta**. Consulta [Personal](/configuracion/personal#asignar-servicios-a-un-profesional).
+Un cliente solo puede reservar un servicio con los profesionales que lo ofrecen. Puedes elegirlos desde el propio servicio:
+
+1. Ve a **Ajustes → Negocio → Servicios y precios** y abre el servicio.
+2. En **Quién lo ofrece**, marca o desmarca a cada profesional. Usa **Marcar todos** o **Quitar todos** para hacerlo de una vez, y el buscador si tu equipo es grande. El contador muestra cuántos lo ofrecen (por ejemplo, **3 de 5**).
+3. Guarda el servicio.
+
+La lista muestra a los profesionales activos que atienden citas. Si alguno no trabaja en ninguna de las sucursales donde se ofrece el servicio, su fila lo indica con **No trabaja donde se ofrece**: puedes marcarlo, pero no aparecerá para reservar hasta que lo asignes a una de esas sucursales o el servicio se ofrezca en la suya.
+
+<Warning>
+Si no marcas a nadie, verás el aviso **Nadie podrá reservar este servicio hasta que marques a alguien.** El servicio se guarda, pero ningún cliente podrá reservarlo.
+</Warning>
+
+<Note>
+**Quién lo ofrece** solo aparece si puedes editar el equipo: el Titular siempre, y los demás niveles con el permiso **Invitar, editar y dar de baja profesionales**. Un Gerente solo ve y cambia a los profesionales de las sucursales que gestiona; los demás conservan lo que tenían.
+</Note>
+
+También puedes hacerlo al revés, desde la ficha de cada profesional: ve a **Ajustes → Negocio → Equipo**, haz clic en **Editar** y marca sus servicios en **Servicios que presta**. Ambos lugares muestran lo mismo. Consulta [Personal](/configuracion/personal#asignar-servicios-a-un-profesional).
 
 ---
 
-## Precios y duración por sucursal
+## Precio y duración por sucursal
 
-El catálogo de servicios es compartido por todas tus sucursales, pero cada sede decide qué servicios ofrece y puede tener su propio precio o duración.
+El catálogo de servicios es compartido por todas tus sucursales. Desde el propio servicio decides en qué sucursales se ofrece y si alguna cobra o tarda distinto.
 
-1. Ve a **Ajustes → Negocio → Sucursales** y haz clic en **Configurar sede** en la sucursal que quieres ajustar.
-2. En **Servicios habilitados**, usa el interruptor de cada servicio para activarlo o desactivarlo en esa sede.
-3. Haz clic en el ícono de lápiz de un servicio para definir un precio o duración propios. Mientras no lo hagas, el servicio muestra **Hereda catálogo**.
+1. Ve a **Ajustes → Negocio → Servicios y precios** y abre el servicio.
+2. En **Dónde se ofrece**, elige **Todas las sucursales** o **Solo algunas**. Con **Solo algunas**, marca o desmarca cada sucursal. Cada fila muestra lo que se usa en esa sede: **Base** cuando usa la duración y el precio del catálogo, el valor propio con la etiqueta **Ajustado**, o **No se ofrece**.
+3. Toca una sucursal para darle otro precio o duración. Activa **Otra duración** o **Otro precio**, escribe el valor y pulsa **Listo**. **Usar catálogo** vuelve a los datos base.
+4. Guarda el servicio.
 
-Los cambios se guardan de inmediato. En la lista de **Servicios y precios**, la columna **Sedes** muestra un punto ámbar en las sucursales que tienen un precio o duración distintos del catálogo.
+Con **Todas las sucursales**, cada sucursal nueva ofrece el servicio desde que la creas, con los datos del catálogo. Si después quitas el servicio de alguna sucursal, el servicio pasa a **Solo algunas**.
+
+En la lista de **Servicios y precios**, cada servicio muestra un punto por sucursal y cuántas lo ofrecen (por ejemplo, **3/4**). Usa los filtros para encontrar rápido:
+
+- **Inactivos**: servicios desactivados.
+- **Sin sucursal**: servicios activos que no se ofrecen en ninguna sucursal, así que nadie puede reservarlos.
+- **Con ajustes**: servicios con un precio o duración distintos en alguna sucursal.
+
+<Note>
+También puedes revisar los servicios de una sola sede en **Ajustes → Negocio → Sucursales → Configurar sede → Servicios habilitados**. Lo que cambies ahí se refleja en el servicio.
+</Note>
 
 ---
 
